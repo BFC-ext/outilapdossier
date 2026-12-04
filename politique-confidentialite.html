@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils AP — Politique de confidentialité</title>
+<style>
+  :root { color-scheme: light; --paper:#fbfbfa; --panel:#ffffff; --ink:#1d1e1c; --ink-soft:#6b6f72; --line:#e4e6e7; --accent:#1780b4; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --paper:#15181a; --panel:#1c2023; --ink:#eceeed; --ink-soft:#99a1a6; --line:#2a3033; --accent:#4fb8ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Inter, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  nav { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 32px; font-size: 14px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  section { padding: 28px 0; border-top: 1px solid var(--line); }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 22px; margin: 0 0 4px; }
+  h3 { font-size: 16px; margin: 22px 0 4px; }
+  p, ul { margin: 0 0 10px; }
+  .meta { color: var(--ink-soft); font-size: 14px; margin-bottom: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Outils AP</h1>
+  <p class="meta">Extension de navigateur à usage interne du cabinet · version 1.11.0 · 4 décembre 2026</p>
+  <nav aria-label="Langue"><a href="#fr">Français</a><a href="#nl">Nederlands</a><a href="#en">English</a><a href="#de">Deutsch</a></nav>
+
+  <section id="fr" lang="fr">
+    <h2>Politique de confidentialité</h2>
+    <p>Outils AP aide les collaborateurs du cabinet à travailler sur le dossier client ouvert dans AdminPulse : forfait, devis, lettre de mission et mail du forfait. Elle agit avec la session que l'utilisateur a déjà ouverte dans AdminPulse et, pour le forfait, dans la base Odoo du client.</p>
+    <h3>Données traitées</h3>
+    <ul>
+      <li>Identité et coordonnées du client et de ses contacts (nom, numéro d'entreprise, numéro de client, adresse, e-mail, civilité, langue), lues sur la fiche AdminPulse.</li>
+      <li>Données financières du dossier : factures, prestations, tarifs, nombres de pièces comptables d'Odoo, forfaits proposés et validés.</li>
+      <li>Le mail du forfait, composé par AdminPulse et envoyé par AdminPulse au client, après confirmation de l'utilisateur.</li>
+      <li>Le jeton de la session AdminPulse de l'utilisateur, lu dans la page et employé en mémoire pour interroger AdminPulse en son nom. Il n'est jamais enregistré ni transmis ailleurs.</li>
+    </ul>
+    <h3>Où vont les données</h3>
+    <p>Uniquement entre le navigateur de l'utilisateur, AdminPulse et Odoo. Aucune donnée n'est transmise à l'éditeur de l'extension ni à un tiers. Aucun serveur n'est interrogé en dehors d'AdminPulse et d'Odoo. Aucune publicité, aucune mesure d'audience, aucun profilage.</p>
+    <h3>Ce qui est conservé</h3>
+    <p>Dans le stockage local du navigateur : les réglages des outils, les devis, les dossiers lus par l'outil Forfait, les forfaits validés et leur historique, le journal des mails. Le dossier ouvert est gardé en stockage de session et effacé à la fermeture du navigateur. Les paramètres de l'outil Lettres de mission (signataires, montants, listes) sont rangés dans le stockage synchronisé de Chrome : si la synchronisation est activée, ils suivent le profil Chrome de l'utilisateur sur ses autres appareils.</p>
+    <h3>Ce qui est écrit dans AdminPulse</h3>
+    <p>Seul l'outil Mail du forfait écrit dans AdminPulse, après confirmation : les paramètres de la tâche de facturation du forfait, son mail et le statut de sa sous-tâche e-mail. Rien n'est écrit dans Odoo.</p>
+    <h3>Suppression</h3>
+    <p>Désinstaller l'extension supprime toutes les données conservées dans le navigateur. Les paramètres synchronisés sont supprimés avec elles.</p>
+    <h3>Contact</h3>
+    <p>[adresse de contact du cabinet]</p>
+  </section>
+
+  <section id="nl" lang="nl">
+    <h2>Privacybeleid</h2>
+    <p>Outils AP helpt de medewerkers van het kantoor bij het werk op het klantdossier dat in AdminPulse open is: forfait, offerte, opdrachtbrief en mail van het forfait. De extensie werkt met de sessie die de gebruiker al geopend heeft in AdminPulse en, voor het forfait, in de Odoo-database van de klant.</p>
+    <h3>Verwerkte gegevens</h3>
+    <ul>
+      <li>Identiteit en gegevens van de klant en zijn contactpersonen (naam, ondernemingsnummer, klantnummer, adres, e-mail, aanspreking, taal), gelezen op de AdminPulse-fiche.</li>
+      <li>Financiële gegevens van het dossier: facturen, prestaties, tarieven, aantallen boekingen in Odoo, voorgestelde en gevalideerde forfaits.</li>
+      <li>De mail van het forfait, opgesteld en verstuurd door AdminPulse naar de klant, na bevestiging door de gebruiker.</li>
+      <li>Het sessietoken van de gebruiker in AdminPulse, gelezen in de pagina en in het geheugen gebruikt om AdminPulse in zijn naam te bevragen. Het wordt nooit bewaard of elders doorgegeven.</li>
+    </ul>
+    <h3>Waar de gegevens naartoe gaan</h3>
+    <p>Alleen tussen de browser van de gebruiker, AdminPulse en Odoo. Er worden geen gegevens doorgegeven aan de uitgever van de extensie of aan derden. Er wordt geen andere server bevraagd dan AdminPulse en Odoo. Geen reclame, geen bezoekersmeting, geen profilering.</p>
+    <h3>Wat bewaard wordt</h3>
+    <p>In de lokale opslag van de browser: de instellingen van de tools, de offertes, de door de tool Forfait gelezen dossiers, de gevalideerde forfaits en hun geschiedenis, het logboek van de mails. Het open dossier wordt in sessieopslag bewaard en gewist wanneer de browser gesloten wordt. De instellingen van de tool Opdrachtbrieven (ondertekenaars, bedragen, lijsten) staan in de gesynchroniseerde opslag van Chrome: als synchronisatie ingeschakeld is, volgen ze het Chrome-profiel van de gebruiker op zijn andere toestellen.</p>
+    <h3>Wat in AdminPulse geschreven wordt</h3>
+    <p>Alleen de tool Mail van het forfait schrijft in AdminPulse, na bevestiging: de parameters van de facturatietaak van het forfait, haar mail en de status van haar e-mail-subtaak. Er wordt niets in Odoo geschreven.</p>
+    <h3>Verwijdering</h3>
+    <p>Door de extensie te verwijderen worden alle in de browser bewaarde gegevens gewist, de gesynchroniseerde instellingen inbegrepen.</p>
+    <h3>Contact</h3>
+    <p>[contactadres van het kantoor]</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>Privacy policy</h2>
+    <p>Outils AP helps the firm's staff work on the client open in AdminPulse: flat fee, quote, engagement letter and flat fee email. It acts with the session the user has already opened in AdminPulse and, for the flat fee, in the client's Odoo database.</p>
+    <h3>Data processed</h3>
+    <ul>
+      <li>Identity and details of the client and its contacts (name, company number, client number, address, email, salutation, language), read from the AdminPulse record.</li>
+      <li>The client's financial data: invoices, time entries, rates, numbers of Odoo accounting entries, proposed and validated fees.</li>
+      <li>The flat fee email, composed by AdminPulse and sent by AdminPulse to the client, after the user's confirmation.</li>
+      <li>The user's AdminPulse session token, read in the page and used in memory to query AdminPulse on their behalf. It is never saved or sent anywhere else.</li>
+    </ul>
+    <h3>Where the data goes</h3>
+    <p>Only between the user's browser, AdminPulse and Odoo. No data is sent to the extension's publisher or to any third party. No server is contacted other than AdminPulse and Odoo. No advertising, no analytics, no profiling.</p>
+    <h3>What is kept</h3>
+    <p>In the browser's local storage: the tools' settings, quotes, clients read by the Flat fee tool, validated fees and their history, the email log. The open client is kept in session storage and erased when the browser closes. The settings of the Engagement letters tool (signatories, amounts, lists) are kept in Chrome's synchronised storage: if sync is on, they follow the user's Chrome profile to their other devices.</p>
+    <h3>What is written to AdminPulse</h3>
+    <p>Only the Flat fee email tool writes to AdminPulse, after confirmation: the parameters of the flat fee billing task, its email and the status of its email sub-task. Nothing is written to Odoo.</p>
+    <h3>Deletion</h3>
+    <p>Uninstalling the extension deletes all data kept in the browser, synchronised settings included.</p>
+    <h3>Contact</h3>
+    <p>[firm contact address]</p>
+  </section>
+
+  <section id="de" lang="de">
+    <h2>Datenschutzerklärung</h2>
+    <p>Outils AP unterstützt die Mitarbeitenden der Kanzlei bei der Arbeit an der in AdminPulse geöffneten Mandantenakte: Pauschale, Angebot, Auftragsschreiben und E-Mail zur Pauschale. Die Erweiterung handelt mit der Sitzung, die der Benutzer bereits in AdminPulse und, für die Pauschale, in der Odoo-Datenbank des Mandanten geöffnet hat.</p>
+    <h3>Verarbeitete Daten</h3>
+    <ul>
+      <li>Identität und Angaben des Mandanten und seiner Kontaktpersonen (Name, Unternehmensnummer, Mandantennummer, Adresse, E-Mail, Anrede, Sprache), aus der AdminPulse-Karteikarte gelesen.</li>
+      <li>Finanzdaten der Akte: Rechnungen, Leistungen, Tarife, Anzahl der Buchungen in Odoo, vorgeschlagene und bestätigte Pauschalen.</li>
+      <li>Die E-Mail zur Pauschale, von AdminPulse erstellt und von AdminPulse an den Mandanten gesendet, nach Bestätigung durch den Benutzer.</li>
+      <li>Das Sitzungstoken des Benutzers in AdminPulse, in der Seite gelesen und im Speicher verwendet, um AdminPulse in seinem Namen abzufragen. Es wird nie gespeichert oder anderswohin übermittelt.</li>
+    </ul>
+    <h3>Wohin die Daten gehen</h3>
+    <p>Nur zwischen dem Browser des Benutzers, AdminPulse und Odoo. Keine Daten werden an den Herausgeber der Erweiterung oder an Dritte übermittelt. Außer AdminPulse und Odoo wird kein Server abgefragt. Keine Werbung, keine Reichweitenmessung, keine Profilbildung.</p>
+    <h3>Was gespeichert wird</h3>
+    <p>Im lokalen Speicher des Browsers: die Einstellungen der Werkzeuge, die Angebote, die vom Werkzeug Pauschale gelesenen Akten, die bestätigten Pauschalen und ihr Verlauf, das Protokoll der E-Mails. Die geöffnete Akte wird im Sitzungsspeicher gehalten und beim Schließen des Browsers gelöscht. Die Einstellungen des Werkzeugs Auftragsschreiben (Unterzeichner, Beträge, Listen) liegen im synchronisierten Speicher von Chrome: Ist die Synchronisierung eingeschaltet, folgen sie dem Chrome-Profil des Benutzers auf seine anderen Geräte.</p>
+    <h3>Was in AdminPulse geschrieben wird</h3>
+    <p>Nur das Werkzeug E-Mail zur Pauschale schreibt in AdminPulse, nach Bestätigung: die Parameter der Abrechnungsaufgabe der Pauschale, ihre E-Mail und den Status ihrer E-Mail-Teilaufgabe. In Odoo wird nichts geschrieben.</p>
+    <h3>Löschung</h3>
+    <p>Die Deinstallation der Erweiterung löscht alle im Browser gespeicherten Daten, einschließlich der synchronisierten Einstellungen.</p>
+    <h3>Kontakt</h3>
+    <p>[Kontaktadresse der Kanzlei]</p>
+  </section>
+</main>
+</body>
+</html>
